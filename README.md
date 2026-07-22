@@ -265,9 +265,9 @@ pandas
 B.Tech Artificial Intelligence  
 Mahindra University
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/anish2626
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/in/anish-kumar-maganti-b6247338a
 
 ---
 
